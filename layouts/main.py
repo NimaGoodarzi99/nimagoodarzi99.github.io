@@ -779,6 +779,34 @@ def hide_from_search(html):
     return html.replace("  <title>", f"  {NOINDEX}\n  <title>", 1)
 
 
+def search_tags(data, name):
+    """Tags that tell search engines which address a page lives at and, on the home page, who the site is about."""
+    site = data["site"]
+    base = site.get("url")
+    if not base:
+        return ""
+    address = base if name == "index.html" else base + name
+    out = [f'<link rel="canonical" href="{attr(address)}">',
+           f'<meta property="og:url" content="{attr(address)}">',
+           f'<meta property="og:site_name" content="{attr(site["name"])}">',
+           f'<meta property="og:image" content="{attr(base + site["headshot"])}">']
+    if name in ("index.html", "about.html"):
+        import json
+        person = {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": site["name"],
+            "url": base,
+            "image": base + site["headshot"],
+            "jobTitle": site["role"],
+            "description": data["meta"]["home"]["description"],
+            "affiliation": {"@type": "CollegeOrUniversity", "name": "Purdue University"},
+            "sameAs": [p["url"] for p in data["profiles"] if p["url"].startswith("http")],
+        }
+        out.append('<script type="application/ld+json">' + json.dumps(person, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    return "".join(f"  {line}\n" for line in out)
+
+
 def render(data):
     """Return {relative path: html} for every page of this layout."""
     import json
@@ -801,6 +829,7 @@ def render(data):
     noindex = data["site"].get("noindex")
     for name, html in pages.items():
         root = themed_page(html, MAIN_THEME, themes["themes"][MAIN_THEME]) if MAIN_THEME else html
+        root = root.replace("  <title>", search_tags(data, name) + "  <title>", 1)
         out[name] = hide_from_search(root) if noindex else root
         for key in VARIANTS:
             out[f"{key}/{name}"] = hide_from_search(themed_page(html, key, themes["themes"][key], up="../"))

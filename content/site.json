@@ -16,6 +16,7 @@
     "headshot": "assets/headshot.jpg",
     "headshot_alt": "Portrait of Nima Goodarzi",
     "cv": null,
+    "url": "https://nimagoodarzi99.github.io/",
     "noindex": false
   },
 
@@ -28,7 +29,7 @@
 
   "meta": {
     "home": {
-      "title": "Nima Goodarzi | Computational Biologist",
+      "title": "Nima Goodarzi | Computational Biologist at Purdue University",
       "description": "Nima Goodarzi is a PhD candidate at Purdue University who studies transcriptional regulation and RNA biology by building multi-omic analysis pipelines (RNA-seq, MeRIP-seq, CUT&Tag, CUT&RUN), currently applied to neurodegenerative disease. Open to Summer 2027 internships."
     },
     "projects": {
