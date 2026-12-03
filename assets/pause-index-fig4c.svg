@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-44 22 872 598" font-family="Helvetica, Arial, sans-serif" fill="#000">
+<rect x="-44" y="22" width="872" height="598" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="1.28">
+<path d="M74.42 118.3H79.90M77.16 118.3V195.03M74.42 195.03H79.90"/>
+<path d="M178.94 111.82H184.42M181.68 111.82V170.53M178.94 170.53H184.42"/>
+<path d="M227.00 140.69H232.48M229.74 140.69V211.55M227.00 211.55H232.48"/>
+<path d="M258.15 184.89H263.63M260.89 184.89V242.35M258.15 242.35H263.63"/>
+<path d="M283.68 211.1H289.16M286.42 211.1V263.28M283.68 263.28H289.16"/>
+<path d="M302.07 141.52H307.55M304.81 141.52V216.66M302.07 216.66H307.55"/>
+<path d="M319.20 201.72H324.68M321.94 201.72V255.96M319.20 255.96H324.68"/>
+<path d="M336.37 164.15H341.85M339.11 164.15V239.94M336.37 239.94H341.85"/>
+<path d="M353.83 258.47H359.31M356.57 258.47V308.97M353.83 308.97H359.31"/>
+<path d="M371.04 193.81H376.52M373.78 193.81V273.37M371.04 273.37H376.52"/>
+<path d="M386.91 220.37H392.39M389.65 220.37V267.15M386.91 267.15H392.39"/>
+<path d="M404.04 256.84H409.52M406.78 256.84V302.72M404.04 302.72H409.52"/>
+<path d="M422.16 244.94H427.64M424.9 244.94V318.16M422.16 318.16H427.64"/>
+<path d="M439.57 268.62H445.05M442.31 268.62V310.24M439.57 310.24H445.05"/>
+<path d="M457.43 325.67H462.91M460.17 325.67V372.02M457.43 372.02H462.91"/>
+<path d="M477.93 361.78H483.41M480.67 361.78V406.3M477.93 406.3H483.41"/>
+<path d="M499.41 379.76H504.89M502.15 379.76V423.37M499.41 423.37H504.89"/>
+<path d="M524.76 410.02H530.24M527.5 410.02V456.26M524.76 456.26H530.24"/>
+<path d="M561.94 456.76H567.42M564.68 456.76V499.49M561.94 499.49H567.42"/>
+<path d="M633.12 502.25H638.60M635.86 502.25V539.66M633.12 539.66H638.60"/>
+</g>
+<polyline fill="none" stroke="#000" stroke-opacity=".6" stroke-width="1.07" points="77.16,156.66 181.68,141.18 229.74,176.12 260.89,213.62 286.42,237.19 304.81,179.09 321.94,228.84 339.11,202.04 356.57,283.72 373.78,233.59 389.65,243.76 406.78,279.78 424.9,281.55 442.31,289.43 460.17,348.84 480.67,384.04 502.15,401.56 527.5,433.14 564.68,478.13 635.86,520.96"/>
+<circle cx="77.16" cy="156.66" r="4.62" fill="#EF7685"/>
+<circle cx="181.68" cy="141.18" r="4.62" fill="#FF8080"/>
+<circle cx="229.74" cy="176.12" r="4.62" fill="#F97C82"/>
+<circle cx="260.89" cy="213.62" r="4.62" fill="#F67B83"/>
+<circle cx="286.42" cy="237.19" r="4.62" fill="#DF6E89"/>
+<circle cx="304.81" cy="179.09" r="4.62" fill="#EB7486"/>
+<circle cx="321.94" cy="228.84" r="4.62" fill="#DB6B8A"/>
+<circle cx="339.11" cy="202.04" r="4.62" fill="#EC7586"/>
+<circle cx="356.57" cy="283.72" r="4.62" fill="#D96B8B"/>
+<circle cx="373.78" cy="233.59" r="4.62" fill="#DC6C8A"/>
+<circle cx="389.65" cy="243.76" r="4.62" fill="#DC6C8A"/>
+<circle cx="406.78" cy="279.78" r="4.62" fill="#D0668D"/>
+<circle cx="424.9" cy="281.55" r="4.62" fill="#C15E91"/>
+<circle cx="442.31" cy="289.43" r="4.62" fill="#BD5C92"/>
+<circle cx="460.17" cy="348.84" r="4.62" fill="#A14E98"/>
+<circle cx="480.67" cy="384.04" r="4.62" fill="#984A9A"/>
+<circle cx="502.15" cy="401.56" r="4.62" fill="#93489B"/>
+<circle cx="527.5" cy="433.14" r="4.62" fill="#8C459C"/>
+<circle cx="564.68" cy="478.13" r="4.62" fill="#713CA0"/>
+<circle cx="635.86" cy="520.96" r="4.62" fill="#4330A6"/>
+<line x1="77.16" y1="61.49" x2="635.86" y2="477.34" stroke="#8B0000" stroke-width="1.71" stroke-dasharray="9.1 9.1"/>
+<line x1="46.21" y1="250.61" x2="666.80" y2="250.61" stroke="#000" stroke-opacity=".6" stroke-width="1.07" stroke-dasharray="5.69 5.69"/>
+<g font-size="17" text-anchor="end"><text x="664" y="58">Slope = -0.494</text><text x="664" y="80">Intercept = 0.17</text><text x="664" y="102">R² = 0.857</text></g>
+<g fill="none" stroke="#000" stroke-width="1.07"><path d="M46.21 37.58V563.57H666.80"/>
+<path d="M43.47 560.3H46.21"/>
+<path d="M43.47 457.07H46.21"/>
+<path d="M43.47 353.84H46.21"/>
+<path d="M43.47 250.61H46.21"/>
+<path d="M43.47 147.37H46.21"/>
+<path d="M43.47 44.14H46.21"/>
+<path d="M100.21 566.31V563.57"/>
+<path d="M237.12 566.31V563.57"/>
+<path d="M374.02 566.31V563.57"/>
+<path d="M510.92 566.31V563.57"/>
+<path d="M647.83 566.31V563.57"/>
+</g>
+<g font-size="15" text-anchor="end"><text x="40" y="565.30">-0.75</text><text x="40" y="462.07">-0.50</text><text x="40" y="358.84">-0.25</text><text x="40" y="255.61">0.00</text><text x="40" y="152.37">0.25</text><text x="40" y="49.14">0.50</text></g>
+<g font-size="15" text-anchor="middle"><text x="100.21" y="583">-0.5</text><text x="237.12" y="583">0.0</text><text x="374.02" y="583">0.5</text><text x="510.92" y="583">1.0</text><text x="647.83" y="583">1.5</text></g>
+<text x="356.5" y="609" font-size="19" text-anchor="middle">RNAP II Pause Index</text>
+<text transform="translate(-24,300.6) rotate(-90)" font-size="19" text-anchor="middle">Mean Differential Expression (LFC)</text>
+<text x="683.24" y="236" font-size="16">Mean gene length</text>
+<text x="683.24" y="256" font-size="15">(log<tspan dy="4" font-size="11">10</tspan><tspan dy="-4"> bp)</tspan></text>
+<image width="17.28" height="86.40" x="683.24" y="265.27" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAEsCAYAAAACUNnVAAAAnklEQVQ4jaVSQQ6AMAgrvsg/+Fe/iRejAu3G4sUYVkpbwLGfvhmA+2PPHxziAeph2oE5GIoeb0dkRhPMcVGLVQXIPrzUoC2sgM1nw7+9XhxBzxAGKY5I4zJGcqUt6SitglGl8+HTkkEvNZ7B3IzFJDUkrkdDuvoqpLGPpVWUmlKvIPykFIQcJktS22dhr9/LSs5vxL8JeFYNgnEQJckLfj0rVZUxIWgAAAAASUVORK5CYII="/>
+<g font-size="14"><text x="707" y="337.23">3.8</text><text x="707" y="313.12">4.0</text><text x="707" y="289.01">4.2</text></g>
+</svg>

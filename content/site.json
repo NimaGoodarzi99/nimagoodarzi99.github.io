@@ -1,0 +1,442 @@
+{
+  "_readme": [
+    "Single source of content for every layout of the site. Edit words here, then run: python3 build.py",
+    "Inline markup allowed in text: *italic*, **bold**, `code`, [link text](https://url) and [link text](@ref).",
+    "@ref links point inside the site and each layout resolves them itself: @projects, @project:<id>, @publications, @experience, @about, @contact.",
+    "\\u00a0 is a non-breaking space and \\u2011 a non-breaking hyphen. A value of null means 'not supplied yet' and is left off the page."
+  ],
+
+  "site": {
+    "name": "Nima Goodarzi",
+    "initials": "NG",
+    "role": "Computational Biologist",
+    "location": "West Lafayette, Indiana",
+    "copyright_year": 2026,
+    "email": "ngoodarz@purdue.edu",
+    "headshot": "assets/headshot.jpg",
+    "headshot_alt": "Portrait of Nima Goodarzi",
+    "cv": null,
+    "noindex": false
+  },
+
+  "profiles": [
+    { "label": "Email", "url": "mailto:ngoodarz@purdue.edu" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/nima-goodarzi-b2a1611a2" },
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=kJwEMzYAAAAJ" },
+    { "label": "ORCID", "url": "https://orcid.org/0000-0002-0874-2135" }
+  ],
+
+  "meta": {
+    "home": {
+      "title": "Nima Goodarzi | Computational Biologist",
+      "description": "Nima Goodarzi is a PhD candidate at Purdue University who studies transcriptional regulation and RNA biology by building multi-omic analysis pipelines (RNA-seq, MeRIP-seq, CUT&Tag, CUT&RUN), currently applied to neurodegenerative disease. Open to Summer 2027 internships."
+    },
+    "projects": {
+      "title": "Projects | Nima Goodarzi",
+      "description": "Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, CUT&Tag, and transposable elements."
+    },
+    "publications": {
+      "title": "Publications | Nima Goodarzi",
+      "description": "Publications and citation record of Nima Goodarzi: RNA polymerase II pausing and transcriptional regulation in a Drosophila tauopathy model, plus review articles on exosomes, nanotherapeutics, and COVID-19."
+    },
+    "experience": {
+      "title": "Experience | Nima Goodarzi",
+      "description": "Research, teaching, mentoring, and education of Nima Goodarzi, a computational biologist studying transcriptional regulation and RNA biology in the Hana Hall Lab at Purdue University."
+    },
+    "about": {
+      "title": "About | Nima Goodarzi",
+      "description": "About Nima Goodarzi, a computational biologist and PhD candidate at Purdue University studying transcriptional regulation and RNA biology, currently in neurodegenerative disease."
+    }
+  },
+
+  "hero": {
+    "status": "Open to Summer 2027 research internships and co-ops in computational biology / bioinformatics (US, onsite)",
+    "status_short": "Open to Summer 2027 internships and co-ops",
+    "headline": "Computational biologist studying **transcriptional regulation and RNA biology** through multi‑omic sequencing analysis",
+    "sub": "PhD candidate in Biochemistry and Molecular Biology at Purdue University. I work alongside bench colleagues, bringing a quantitative perspective to experimental design and building reproducible analysis pipelines for their RNA-seq, MeRIP-seq, CUT&Tag, and CUT&RUN data, currently to understand how gene regulation fails in neurodegenerative disease.",
+    "tagline": "Computational biologist studying transcriptional regulation and RNA biology. PhD candidate, Biochemistry and Molecular Biology, Purdue University."
+  },
+
+  "about": {
+    "label": "About",
+    "heading": "How transcription and RNA regulation break down in disease",
+    "lead": "I study how cells lose control of {transcription} and {RNA modification} in disease, and I build the pipelines that show it.",
+    "paragraphs": [
+      "I’m a PhD candidate in the **Hana Hall Lab** at Purdue University. I use **computational genomics** to study how tau pathology alters gene expression in a *Drosophila* model, integrating sequencing data on RNA polymerase II dynamics, chromatin state, m6A RNA modification, and transposable elements.",
+      "Trained in **cell and molecular biology**, I let the biological question guide the analysis, and I **pick up new fields and methods quickly**. When the standard tools do not fit a question, I build a new one, such as the [differential relative Pause Index](@project:pol2-pausing).",
+      "I do my best work **in a team**. I help design selected genome-wide studies with the colleagues who run the experiments, and I **lead the analysis**, from pipeline to publication. All five of my publications are collaborations.",
+      "My biology is **not limited to transcription**. My four [review articles](@publications), **two of them as co-first author**, span inflammation, viral entry, and cancer nanomedicine, and my preliminary exam proposal asked how m6A modification might shape microglial inflammation in tauopathy. The methods I use are the same ones applied in **oncology and immunology**, and I’m affiliated with the Purdue Institute for Cancer Research."
+    ],
+    "home_paragraphs": [
+      "I am a PhD candidate in the Hana Hall Lab at Purdue University, where I study transcriptional regulation and RNA biology. My work is mostly computational: I work with colleagues on the design of selected genome-wide studies. They carry out the experiments, and I build the pipelines and interpret the resulting data.",
+      "I trained as a cell and molecular biologist, so I start from the biology and pick up new fields and methods quickly. When the standard tools do not fit a question, I build a new one, such as the [differential relative Pause Index](@project:pol2-pausing).",
+      "I do my best work in a team, and my biology is not limited to transcription: my four [review articles](@publications), two of them as co-first author, covered immune modulation, inflammation, and nanomedicine for lung cancer, and my preliminary exam proposal was on the role of METTL3 and m6A modification in regulating the microglial inflammatory response in tauopathy through the NF-κB pathway. The methods I use, and the way I learn a new field, carry over to other disease areas."
+    ],
+    "page_title": "Computational biologist, working alongside the bench",
+    "glance": ["PhD candidate, Purdue", "Hana Hall Lab", "West Lafayette, IN", "Open to Summer 2027 internships"],
+    "background_label": "Background",
+    "background_heading": "How I got here",
+    "background": [
+      "I earned my B.Sc. in **Cell and Molecular Biology** at Kharazmi University in Tehran, where I co-authored four [review articles](@publications) on exosome therapeutics, nanomedicine, and COVID-19 therapeutics. Alongside my degree, I studied **computer science and machine learning** independently: algorithms, linear algebra, and the theory behind the models.",
+      "I began my PhD at Purdue University in **January 2024** and expect to graduate in **December 2028**. My doctoral research builds on that computational foundation: I develop pipelines for RNA sequencing and chromatin profiling and bring the datasets together.",
+      "Through graduate course projects, I’ve added **single-cell and spatial transcriptomics**. I’m eager to apply those skills during an **internship**, on a collaborative research project."
+    ],
+    "outside_label": "Outside of research",
+    "outside_heading": "Music, cooking, and other interests",
+    "outside": [
+      "I play the santur and setar, two instruments from the Iranian classical tradition, as well as the cello and guitar. I also enjoy functional training, playing badminton, cooking, and baking. My interests extend to philosophy and quantum physics."
+    ]
+  },
+
+  "what_i_do": {
+    "label": "What I do",
+    "heading": "From raw reads to biological conclusions",
+    "cards": [
+      {
+        "title": "Multi-omic pipeline development",
+        "text": "End-to-end pipelines from raw reads to figures for RNA-seq, MeRIP-seq, CUT&Tag, and CUT&RUN, built as reproducible R Markdown workflows with automated SLURM job generation on HPC."
+      },
+      {
+        "title": "Epigenomics and epitranscriptomics analysis",
+        "text": "Peak calling, spike-in normalization, differential binding and differential methylation, metagene profiling, and RNA polymerase II pausing analysis."
+      },
+      {
+        "title": "Data integration and modeling",
+        "text": "Combining data types across regulatory mechanisms, including machine-learning models that relate RNA-modification features to expression changes."
+      },
+      {
+        "title": "Experimental design with the bench",
+        "text": "Quantitative input on the design of some of the lab's sequencing experiments before they are run, assay troubleshooting from the data side, and analyses that feed into manuscripts."
+      }
+    ]
+  },
+
+  "featured": {
+    "label": "Featured research",
+    "nav_label": "Research",
+    "heading": "A differential, relative Pause Index for RNA polymerase II",
+    "status": "Published · *Frontiers in Aging Neuroscience*, 2026",
+    "project_id": "pol2-pausing",
+    "blocks": [
+      {
+        "heading": "Why it matters",
+        "paragraphs": [
+          "At many genes, RNA polymerase II starts transcribing, then pauses just past the start site until it is released. How readily it is released helps set how much RNA the gene makes, so a block at this step can lower a gene's expression."
+        ]
+      },
+      {
+        "heading": "What I built",
+        "paragraphs": [
+          "A standard pausing index shows where polymerase sits on a gene, but not whether it has just started or is actively transcribing. I built a Pause Index that is differential, comparing each gene between the disease model and control, and relative, setting the change in starting polymerase (Ser5-P) against the change in transcribing polymerase (Ser2-P). It gives one number per gene: above 0 means more pausing in the disease model."
+        ]
+      },
+      {
+        "heading": "What it showed",
+        "paragraphs": [
+          "Long neuronal genes lose expression in a *Drosophila* tauopathy model. Across every significantly differentially expressed gene, more pausing went with lower expression and greater gene length, consistent with a defect in the transition from initiation to elongation. The index needs only Ser5-P and Ser2-P profiles from two conditions, so it is not tied to this model or disease."
+        ]
+      }
+    ],
+    "role": "**My role in the paper:** formal analysis, methodology, visualization, and manuscript review and editing. The RNA-seq and CUT&RUN experiments were performed by my colleagues in the Hana Hall Lab.",
+    "links": [
+      { "label": "Read the paper", "url": "https://doi.org/10.3389/fnagi.2026.1851916" },
+      { "label": "RNA-seq data (GEO)", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325347" },
+      { "label": "CUT&RUN data (GEO)", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325348" }
+    ],
+    "figure_alt": "Schematic of the two windows used by the Pause Index: a promoter window of 250 base pairs either side of the transcription start site, and a gene body window from 500 base pairs after the start site to 500 base pairs before the end site.",
+    "figure_caption": "How the index is built. For each mark, promoter signal is divided by gene body signal and compared between tau and control flies. The elongation term (Ser2-P) is then subtracted from the initiation term (Ser5-P).",
+    "result_figure": {
+      "src": "assets/pause-index-fig4c.svg",
+      "width": 872,
+      "height": 598,
+      "alt": "Dot plot of 20 gene bins. As the mean RNA polymerase II Pause Index rises from about -0.6 to 1.5, mean differential expression falls from about 0.25 to -0.65 log fold change, and mean gene length increases. A fitted line has slope -0.494 and R squared 0.857.",
+      "caption": "What the index showed. Every significantly differentially expressed gene, ranked by Pause Index and grouped into 20 equal-sized bins (one point per bin). The pattern is genome-wide: as pausing rises, mean expression falls and mean gene length (color) increases.",
+      "credit": "Adapted from Figure 4C of Cottingham K, **Goodarzi N**, Fries D, Lirushie G, Hall H. [*Frontiers in Aging Neuroscience*. 2026;18:1851916](https://doi.org/10.3389/fnagi.2026.1851916). Reproduced under CC BY 4.0."
+    }
+  },
+
+  "projects": {
+    "label": "Projects",
+    "home_label": "Selected projects",
+    "heading": "What I have built",
+    "other_label": "Ongoing work",
+    "other_heading": "Other projects",
+    "intro": "Pipelines and analyses for multi-omic studies of transcriptional regulation and RNA biology. The lab's sequencing experiments are performed by my bench colleagues, and I lead the analysis of the data. The published Pol II pausing study comes first. The other projects are ongoing and unpublished, so their cards describe the problem, the approach, and what I built.",
+    "home_ids": ["m6a", "cut-and-tag"],
+    "items": [
+      {
+        "id": "pol2-pausing",
+        "featured": true,
+        "status": "Published · 2026",
+        "published": true,
+        "title": "RNA polymerase II pausing and long-gene suppression in tauopathy",
+        "summary": "The study linked lower expression of long neuronal genes in a tauopathy model to increased promoter-proximal RNA polymerase II pausing. I developed the differential relative Pause Index used to measure it. The RNA-seq and CUT&RUN experiments were performed by my colleagues.",
+        "built_label": "My contribution",
+        "built": [
+          "RNAP II pausing index analysis of the lab's CUT&RUN data, including a differential relative Pause Index that contrasts initiating (Ser5-P) and elongating (Ser2-P) polymerase",
+          "Integration with RNA-seq",
+          "Analysis for the reviewer response"
+        ],
+        "links": [
+          { "label": "Paper: *Frontiers in Aging Neuroscience* (2026)", "url": "https://doi.org/10.3389/fnagi.2026.1851916" },
+          { "label": "RNA-seq: GSE325347", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325347" },
+          { "label": "CUT&RUN: GSE325348", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325348" }
+        ],
+        "tags": ["CUT&RUN", "RNA-seq", "Pol II pausing", "R / Bioconductor"]
+      },
+      {
+        "id": "m6a",
+        "status": "In progress",
+        "title": "m6A differential methylation in chromatin-associated RNA: analysis and R package",
+        "summary": "A MeRIP-seq workflow to map m6A on chromatin-associated RNA in a tauopathy model and test how changes in the modification relate to gene expression.",
+        "built_label": "What I built",
+        "built": [
+          "A strand-aware summit-finding pipeline",
+          "Feature-level metagene profiles (5′UTR, internal exons and introns, 3′UTR) using junction-safe transcript-space tiling",
+          "Merged-peak-level differential testing across samples",
+          "A Random Forest framework (`ranger`) that models expression change from the location and magnitude of m6A changes, with gene-grouped cross-validation and held-out permutation importance",
+          "An R package for these methods, in development"
+        ],
+        "repo": null,
+        "tags": ["MeRIP-seq", "m6A", "epitranscriptomics", "machine learning", "R package development"]
+      },
+      {
+        "id": "cut-and-tag",
+        "title": "CUT&Tag analysis pipelines",
+        "summary": "Pipelines that take the lab's CUT&Tag data from raw reads to differential analysis, for marks of repressive chromatin and DNA damage.",
+        "built_label": "What I built",
+        "built": [
+          "Spike-in normalization, with scaling factors computed from the human nuclei spike-in reads",
+          "A single script that submits every step of the pipeline to the cluster (SLURM)",
+          "Peak calling (MACS3), differential analysis (DiffBind), and bigWig tracks",
+          "Input on CUT&Tag experimental design and troubleshooting with bench colleagues"
+        ],
+        "tags": ["CUT&Tag", "spike-in normalization", "MACS3", "DiffBind", "SLURM"]
+      },
+      {
+        "id": "transposable-elements",
+        "status": "Preliminary analysis",
+        "title": "Transposable element expression",
+        "summary": "A preliminary analysis of whether transposable element expression differs between conditions, at the level of TE families and of individual loci.",
+        "built_label": "What I did",
+        "built": [
+          "Set up a TEtranscripts / TEcount / TElocal + DESeq2 workflow for family-level and locus-level quantification",
+          "Added a check for host-gene transcription signal when estimating TE expression in nascent-RNA data"
+        ],
+        "tags": ["transposable elements", "TEtranscripts", "DESeq2"]
+      }
+    ],
+    "more_label": "Also",
+    "more_heading": "Additional analyses",
+    "more": []
+  },
+
+  "skills": {
+    "label": "Skills",
+    "split_label": "Toolkit",
+    "heading": "Data types, methods, and tools",
+    "groups": [
+      {
+        "label": "Working style",
+        "icon": "people",
+        "tags": ["Cross-functional collaboration with bench scientists", "Scientific writing and communication", "Scientific illustration and data visualization", "Critical thinking and rigorous data interpretation", "Self-directed technical learning and cross-disciplinary research awareness", "Teaching and mentoring", "AI-augmented workflow development (Claude Code, Codex)"]
+      },
+      {
+        "label": "Sequencing data types I analyze",
+        "icon": "signal",
+        "tags": ["Bulk RNA-seq", "Chromatin-associated RNA-seq", "MeRIP-seq (m6A)", "CUT&Tag-seq", "CUT&RUN-seq", "Single-cell / single-nucleus RNA-seq (course projects)", "Visium spatial transcriptomics (course projects)"]
+      },
+      {
+        "label": "Languages and tools",
+        "icon": "code",
+        "subgroups": [
+          { "label": "Programming languages", "tags": ["R", "Python", "Bash"] },
+          { "label": "R packages", "tags": ["tidyverse", "Bioconductor", "R Markdown", "DESeq2", "DiffBind", "Seurat"] },
+          { "label": "Python packages", "tags": ["NumPy", "pandas", "scikit-learn", "Scanpy"] },
+          { "label": "Unix command-line tools", "tags": ["FastQC / MultiQC", "STAR", "Bowtie2", "SAMtools", "BEDTools", "deepTools", "MACS3", "Salmon", "featureCounts"] },
+          { "label": "Other", "tags": ["Git / GitHub", "IGV", "Adobe Illustrator"] }
+        ]
+      },
+      {
+        "label": "Analysis methods",
+        "icon": "chart",
+        "tags": ["Differential analysis (expression, binding, m6A, transposable elements)", "Pol II pausing and metagene profiling", "RNA processing (splicing, intron retention, polyadenylation)", "Multi-omic integration", "Machine learning and model evaluation"]
+      },
+      {
+        "label": "Computing and reproducibility",
+        "icon": "server",
+        "tags": ["HPC cluster computing (SLURM)", "conda environment management", "Automated, reproducible R Markdown pipelines", "Standardized project structure"]
+      },
+      {
+        "label": "Wet lab",
+        "icon": "flask",
+        "text": "Basic biochemistry and molecular biology techniques (PCR, qPCR, Western blotting); *Drosophila* genetics, husbandry, crosses, and tissue collection."
+      }
+    ]
+  },
+
+  "experience": {
+    "label": "Experience",
+    "home_heading": "Research and teaching",
+    "page_title": "Research, teaching, and education",
+    "page_intro": "Computational analysis for multi-omic studies of transcriptional regulation and RNA biology, plus teaching R and bioinformatics at Purdue.",
+    "items": [
+      {
+        "when": "Jan 2024 – present",
+        "title": "Graduate Research Assistant",
+        "org": "Hana Hall Lab, Department of Biochemistry, Purdue University",
+        "place": "West Lafayette, IN",
+        "note": "Also affiliated with the Purdue Institute for Cancer Research.",
+        "home": true,
+        "home_bullets": 2,
+        "bullets": [
+          "Lead the computational analysis for the lab's multi-omic studies of transcriptional dysregulation in a *Drosophila* tauopathy model of neurodegeneration.",
+          "Second author on a [2026 paper](@publications) linking RNA polymerase II pausing to suppression of long neuronal genes; developed the differential relative Pause Index and performed the pausing and reviewer-response analyses.",
+          "Designed and built reusable pipelines for RNA-seq, MeRIP-seq, CUT&Tag, and CUT&RUN, used across multiple lab projects.",
+          "Help bench colleagues design some of the lab's sequencing experiments from the quantitative side, and troubleshoot and interpret their chromatin and m6A mapping experiments.",
+          "Developing an R package for chromatin-associated RNA MeRIP-seq analysis."
+        ]
+      },
+      {
+        "when": "2025 – 2026",
+        "title": "Graduate Teaching Assistant",
+        "org": "Department of Biochemistry, Purdue University",
+        "home": true,
+        "bullets": [
+          {
+            "short": "**BCHM 421: R for Molecular Biosciences** (undergraduate), Fall 2026",
+            "full": "**BCHM 421: R for Molecular Biosciences** (undergraduate), Fall 2026. Teach and assess R programming and data analysis through R Markdown lab exercises."
+          },
+          {
+            "short": "**BCHM 612: Bioinformatic Analysis of Genome-Scale Data** (graduate), Fall 2025",
+            "full": "**BCHM 612: Bioinformatic Analysis of Genome-Scale Data** (graduate), Fall 2025."
+          }
+        ]
+      },
+      {
+        "when": "Mentoring",
+        "title": "Undergraduate research mentor",
+        "org": "Purdue University",
+        "bullets": [
+          "Mentor an undergraduate researcher, including teaching experimental techniques (Western blotting, PCR, genomic DNA extraction, and fly work) and guiding a competitive scholarship research proposal."
+        ]
+      },
+      {
+        "when": "2018 – 2022",
+        "title": "Earlier research",
+        "org": "Kharazmi University",
+        "place": "Tehran, Iran",
+        "bullets": [
+          "Co-authored four peer-reviewed [review articles](@publications), two of them as co-first author, on stem-cell-derived exosomes, nanotherapeutics, and COVID-19 therapeutic strategies, covering immune modulation and inflammation, viral entry, and drug delivery in lung cancer."
+        ]
+      }
+    ]
+  },
+
+  "education": {
+    "label": "Education",
+    "heading": "Education",
+    "items": [
+      {
+        "degree": "Ph.D., Biochemistry and Molecular Biology",
+        "school": "Purdue University, West Lafayette, IN",
+        "when": "Jan 2024 – Dec 2028 (expected)",
+        "detail": "Hana Hall Lab. Research: transcriptional regulation and RNA biology (epitranscriptomics) in neurodegenerative disease models.",
+        "coursework": "Coursework: Computational Multi-Omics (in progress), Bioinformatic Analysis of Genome-Scale Data, Statistical Methods for Biology, Eukaryotic Gene Expression, Macromolecules, Critical Thinking and Communication in Biochemistry I and II, Introduction to Graduate Research in Biochemistry I, Responsible Conduct of Research, Seminar in Biochemistry."
+      },
+      {
+        "degree": "B.Sc., Cell and Molecular Biology",
+        "school": "Kharazmi University, Tehran, Iran",
+        "when": "2018 – 2022"
+      }
+    ],
+    "honors_heading": "Honors and awards",
+    "honors": [
+      { "title": "Bird Stair Graduate Student Fellowship", "org": "Department of Biochemistry, Purdue University", "when": "Spring 2026" }
+    ]
+  },
+
+  "publications": {
+    "label": "Publications",
+    "home_heading": "Latest research article",
+    "page_title": "Papers and data",
+    "page_intro": "Newest first. Research articles report original work; review articles summarize published literature.",
+    "research_heading": "Research articles",
+    "reviews_heading": "Review articles",
+    "research": [
+      {
+        "year": 2026,
+        "title": "Tau-induced increase in promoter-proximal RNA polymerase II pausing is linked to suppressed expression of long neuronal genes in a *Drosophila* tauopathy model",
+        "authors": "Cottingham K, **Goodarzi N**, Fries D, Lirushie G, Hall H",
+        "venue": "*Frontiers in Aging Neuroscience*. 2026;18:1851916.",
+        "plain": "In a fly model of tauopathy, long neuronal genes with lower expression also showed greater RNA polymerase II pausing near their promoters.",
+        "doi": "10.3389/fnagi.2026.1851916"
+      }
+    ],
+    "reviews": [
+      {
+        "year": 2022,
+        "title": "Molecular Insight into the Therapeutic Effects of Stem Cell-Derived Exosomes in Respiratory Diseases and the Potential for Pulmonary Delivery",
+        "authors": "Azhdari MH†, **Goodarzi N†**, Doroudian M, MacLoughlin R († co-first authors)",
+        "venue": "*International Journal of Molecular Sciences*. 2022;23(11):6273.",
+        "doi": "10.3390/ijms23116273",
+        "cited_by": 61
+      },
+      {
+        "year": 2022,
+        "title": "Potential COVID-19 therapeutic approaches targeting angiotensin-converting enzyme 2; An updated review",
+        "authors": "Zanganeh S, **Goodarzi N**, Doroudian M, Movahed E",
+        "venue": "*Reviews in Medical Virology*. 2022;32(4):e2321.",
+        "doi": "10.1002/rmv.2321",
+        "cited_by": 27
+      },
+      {
+        "year": 2022,
+        "title": "Mesenchymal stem cells and their derived exosomes to combat Covid-19",
+        "authors": "Yousefi Dehbidi M, **Goodarzi N**, Azhdari MH, Doroudian M",
+        "venue": "*Reviews in Medical Virology*. 2022;32(2):e2281.",
+        "doi": "10.1002/rmv.2281",
+        "cited_by": 64
+      },
+      {
+        "year": 2021,
+        "title": "Smart Nanotherapeutics and Lung Cancer",
+        "authors": "Doroudian M†, Azhdari MH†, **Goodarzi N†**, O'Sullivan D, Donnelly SC († co-first authors)",
+        "venue": "*Pharmaceutics*. 2021;13(11):1972.",
+        "doi": "10.3390/pharmaceutics13111972",
+        "cited_by": 73
+      }
+    ],
+    "data_heading": "Data behind the research article",
+    "data_note": "Generated by my colleagues in the Hana Hall Lab and deposited in the NCBI Gene Expression Omnibus. Linked here so readers can find the data analyzed in the paper.",
+    "data": [
+      { "label": "RNA-seq · GSE325347", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325347" },
+      { "label": "CUT&RUN · GSE325348", "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325348" }
+    ]
+  },
+
+  "citations": {
+    "label": "Citation record",
+    "chart_title": "Citations per year",
+    "source": "Google Scholar",
+    "snapshot": "28 November 2026",
+    "total": 225,
+    "h_index": 4,
+    "i10_index": 4,
+    "note": "All citations so far are to the four review articles (2021–2022). The research article was published in September 2026.",
+    "years": [[2021, 2], [2022, 40], [2023, 54], [2024, 37], [2025, 59], [2026, 27]],
+    "year_to_date": 2026,
+    "axis_max": 60,
+    "axis_step": 20
+  },
+
+  "contact": {
+    "label": "Contact",
+    "heading": "Get in touch",
+    "text": "I am looking for a Summer 2027 research internship or co-op in computational biology or bioinformatics, onsite in the US, ideally working on transcriptional regulation, RNA biology, epigenomics, or single-cell and spatial genomics. I am open across disease areas, including neurodegeneration and oncology. I am also glad to hear from researchers interested in collaborating.",
+    "projects_heading": "Interested in this work?",
+    "projects_text": "I am looking for a Summer 2027 research internship or co-op in computational biology or bioinformatics.",
+    "about_heading": "Let's talk",
+    "about_text": "I am looking for a Summer 2027 research internship or co-op in computational biology or bioinformatics. I am also glad to hear from researchers interested in collaborating."
+  }
+}

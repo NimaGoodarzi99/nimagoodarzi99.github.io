@@ -1,0 +1,9 @@
+# Private planning notes: keep out of the public repo
+Profile_Website_Plan.md
+website-content.md
+website-copy-review.md
+.DS_Store
+CV_GoodarziNima_20260813.pdf
+# Design notes: kept local, like the planning notes
+styles-and-themes/
+__pycache__/
