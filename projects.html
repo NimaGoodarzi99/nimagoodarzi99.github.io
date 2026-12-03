@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Nima Goodarzi</title>
-  <meta name="description" content="Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, CUT&amp;Tag, and transposable elements.">
+  <meta name="description" content="Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, and CUT&amp;Tag.">
   <meta name="author" content="Nima Goodarzi">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects | Nima Goodarzi">
-  <meta property="og:description" content="Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, CUT&amp;Tag, and transposable elements.">
+  <meta property="og:description" content="Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, and CUT&amp;Tag.">
   <meta name="theme-color" content="#F3F6F9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0A1119" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -132,11 +132,10 @@
             <p class="summary">A MeRIP-seq workflow to map m6A on chromatin-associated RNA in a tauopathy model and test how changes in the modification relate to gene expression.</p>
             <p class="built-label">What I built</p>
             <ul class="built">
-              <li>A strand-aware summit-finding pipeline</li>
+              <li>A strand-aware summit-finding pipeline that improves the resolution of m6A mapping computationally</li>
               <li>Feature-level metagene profiles (5′UTR, internal exons and introns, 3′UTR) using junction-safe transcript-space tiling</li>
-              <li>Merged-peak-level differential testing across samples</li>
-              <li>A Random Forest framework (<code>ranger</code>) that models expression change from the location and magnitude of m6A changes, with gene-grouped cross-validation and held-out permutation importance</li>
-              <li>An R package for these methods, in development</li>
+              <li>Machine-learning models that relate m6A changes to changes in gene expression</li>
+              <li>An R package that brings these methods together, currently in development</li>
             </ul>
             <ul class="tags"><li class="tag">MeRIP-seq</li><li class="tag">m6A</li><li class="tag">epitranscriptomics</li><li class="tag">machine learning</li><li class="tag">R package development</li></ul>
           </article>
@@ -147,24 +146,12 @@
             <p class="summary">Pipelines that take the lab's CUT&amp;Tag data from raw reads to differential analysis, for marks of repressive chromatin and DNA damage.</p>
             <p class="built-label">What I built</p>
             <ul class="built">
-              <li>Spike-in normalization, with scaling factors computed from the human nuclei spike-in reads</li>
+              <li>Spike-in normalization using whole human nuclei as the spike-in, not genomic DNA, with scaling factors computed from their reads</li>
               <li>A single script that submits every step of the pipeline to the cluster (SLURM)</li>
               <li>Peak calling (MACS3), differential analysis (DiffBind), and bigWig tracks</li>
               <li>Input on CUT&amp;Tag experimental design and troubleshooting with bench colleagues</li>
             </ul>
             <ul class="tags"><li class="tag">CUT&amp;Tag</li><li class="tag">spike-in normalization</li><li class="tag">MACS3</li><li class="tag">DiffBind</li><li class="tag">SLURM</li></ul>
-          </article>
-
-          <article class="card project-card" id="transposable-elements">
-            <div class="card-top"><span class="idx">04</span><span class="status">Preliminary analysis</span></div>
-            <h3>Transposable element expression</h3>
-            <p class="summary">A preliminary analysis of whether transposable element expression differs between conditions, at the level of TE families and of individual loci.</p>
-            <p class="built-label">What I did</p>
-            <ul class="built">
-              <li>Set up a TEtranscripts / TEcount / TElocal + DESeq2 workflow for family-level and locus-level quantification</li>
-              <li>Added a check for host-gene transcription signal when estimating TE expression in nascent-RNA data</li>
-            </ul>
-            <ul class="tags"><li class="tag">transposable elements</li><li class="tag">TEtranscripts</li><li class="tag">DESeq2</li></ul>
           </article>
 
         </div>

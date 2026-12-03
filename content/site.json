@@ -33,7 +33,7 @@
     },
     "projects": {
       "title": "Projects | Nima Goodarzi",
-      "description": "Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, CUT&Tag, and transposable elements."
+      "description": "Analysis pipelines and projects by Nima Goodarzi on transcriptional regulation and RNA biology: RNA polymerase II pausing, m6A MeRIP-seq, and CUT&Tag."
     },
     "publications": {
       "title": "Publications | Nima Goodarzi",
@@ -191,11 +191,10 @@
         "summary": "A MeRIP-seq workflow to map m6A on chromatin-associated RNA in a tauopathy model and test how changes in the modification relate to gene expression.",
         "built_label": "What I built",
         "built": [
-          "A strand-aware summit-finding pipeline",
+          "A strand-aware summit-finding pipeline that improves the resolution of m6A mapping computationally",
           "Feature-level metagene profiles (5′UTR, internal exons and introns, 3′UTR) using junction-safe transcript-space tiling",
-          "Merged-peak-level differential testing across samples",
-          "A Random Forest framework (`ranger`) that models expression change from the location and magnitude of m6A changes, with gene-grouped cross-validation and held-out permutation importance",
-          "An R package for these methods, in development"
+          "Machine-learning models that relate m6A changes to changes in gene expression",
+          "An R package that brings these methods together, currently in development"
         ],
         "repo": null,
         "tags": ["MeRIP-seq", "m6A", "epitranscriptomics", "machine learning", "R package development"]
@@ -206,24 +205,12 @@
         "summary": "Pipelines that take the lab's CUT&Tag data from raw reads to differential analysis, for marks of repressive chromatin and DNA damage.",
         "built_label": "What I built",
         "built": [
-          "Spike-in normalization, with scaling factors computed from the human nuclei spike-in reads",
+          "Spike-in normalization using whole human nuclei as the spike-in, not genomic DNA, with scaling factors computed from their reads",
           "A single script that submits every step of the pipeline to the cluster (SLURM)",
           "Peak calling (MACS3), differential analysis (DiffBind), and bigWig tracks",
           "Input on CUT&Tag experimental design and troubleshooting with bench colleagues"
         ],
         "tags": ["CUT&Tag", "spike-in normalization", "MACS3", "DiffBind", "SLURM"]
-      },
-      {
-        "id": "transposable-elements",
-        "status": "Preliminary analysis",
-        "title": "Transposable element expression",
-        "summary": "A preliminary analysis of whether transposable element expression differs between conditions, at the level of TE families and of individual loci.",
-        "built_label": "What I did",
-        "built": [
-          "Set up a TEtranscripts / TEcount / TElocal + DESeq2 workflow for family-level and locus-level quantification",
-          "Added a check for host-gene transcription signal when estimating TE expression in nascent-RNA data"
-        ],
-        "tags": ["transposable elements", "TEtranscripts", "DESeq2"]
       }
     ],
     "more_label": "Also",
@@ -244,7 +231,7 @@
       {
         "label": "Sequencing data types I analyze",
         "icon": "signal",
-        "tags": ["Bulk RNA-seq", "Chromatin-associated RNA-seq", "MeRIP-seq (m6A)", "CUT&Tag-seq", "CUT&RUN-seq", "Single-cell / single-nucleus RNA-seq (course projects)", "Visium spatial transcriptomics (course projects)"]
+        "tags": ["Bulk RNA-seq", "Chromatin-associated RNA-seq", "MeRIP-seq (m6A)", "CUT&Tag-seq", "CUT&RUN-seq", "Nanopore direct RNA sequencing", "Long-read genome sequencing", "Single-cell / single-nucleus RNA-seq (course projects)", "Visium spatial transcriptomics (course projects)"]
       },
       {
         "label": "Languages and tools",
